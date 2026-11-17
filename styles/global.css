@@ -1,0 +1,42 @@
+:root {
+    --body-color: #dbdbdb;
+    --body-bg-color: #292929;
+    --link-visited: #95daf3;
+    --link-focus-outline: #8fb3e6;
+}
+
+body {
+    color: var(--body-color);
+    background-color: var(--body-bg-color);
+    max-width: 640px;
+    margin: 0 auto;
+    padding-top: 6em;
+    padding-left: 1.5em;
+    padding-right: 1.5em;
+}
+
+a,
+a:visited {
+    color: var(--link-visited);
+}
+
+a:focus {
+    outline: 2px solid var(--link-focus-outline);
+}
+
+.post-heading {
+    font-size: 1.6em;
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+.post-date {
+    color: #999;
+    margin-top: -0.5em;
+    margin-bottom: 2em;
+    font-size: 0.85em;
+}
+
+.post-content {
+    line-height: 1.5;
+}
