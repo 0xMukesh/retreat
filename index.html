@@ -5,6 +5,11 @@
         <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
         <link rel="stylesheet" href="https://latex.vercel.app/style.css" />
         <link rel="stylesheet" href="./global.css" />
+        <script
+            id="MathJax-script"
+            async
+            src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+        ></script>
     </head>
     <body>
         <h1>Winter Programming Retreat</h1>
@@ -28,6 +33,7 @@
                         </li>
                     </ol>
                 </li>
+                <li><a href="#ai">AI Disclosure</a></li>
             </ol>
         </nav>
 
@@ -40,7 +46,7 @@
         </p>
         <p>
             We also feel that side-quests and recreational programming in
-            general are a really good way to explore computer science in a more
+            general are a really great way to explore computer science in a more
             <em>fun</em> way, in contrast to the traditional structure of
             syllabi, deadlines, and grades, and often a more effective one.
         </p>
@@ -123,12 +129,267 @@
 
         <h2 id="ideas">What can I work on?</h2>
         <p>
-            Here is a list of curated ideas which you can use as a source of
-            inspiration:
+            If you're looking for a source of inspiration for a project idea,
+            feel free to go through the below list of project ideas, along with
+            a couple of related detours and corresponding resources. We've tried
+            to cover project ideas of varying complexities, and obviously, the
+            list is not exhaustive. If you still feel confused, don't hesitate
+            to drop a message in the group chat so that we can help you out!
         </p>
-        <p>TODO</p>
+
+        <ol>
+            <li>
+                Making your own personal website
+
+                <ul>
+                    <li>
+                        Building a personal website, which also acts as your
+                        blog, is a simple and enjoyable way to get started with
+                        programming. All you need to get started is HTML, CSS,
+                        and JS, and a GitHub account to host it on
+                        <a href="https://docs.github.com/en/pages"
+                            >GitHub Pages</a
+                        >.
+                        <a href="https://www.theodinproject.com"
+                            >The Odin Project</a
+                        >
+                        is a really good resource to learn the fundamentals of
+                        web development.
+                    </li>
+                    <li>
+                        Apart from programming, there has been a recent
+                        resurgence of
+                        <a href="https://indieweb.org">Indie Web</a> movement,
+                        thanks to platforms like
+                        <a href="https://neocities.org">Neocities</a>. If you're
+                        curious to know more about this, we highly recommend
+                        checking out this really awesome Bangalore-based
+                        community called
+                        <a href="https://blr.indiewebclub.org"
+                            >IndieWebClub BLR</a
+                        >. There is also a search engine which indexes over
+                        indie websites specifically:
+                        <a href="https://wiby.me">Wiby</a>.
+                    </li>
+                    <li>
+                        If you've previously used frameworks like
+                        <a href="https://gohugo.io">Hugo</a> or
+                        <a href="https://www.gatsbyjs.com">Gatsby</a> then you
+                        can try building a minimal
+                        <a
+                            href="https://en.wikipedia.org/wiki/Static_site_generator"
+                            >SSG</a
+                        >
+                        of your own.
+
+                        <ul>
+                            <li>
+                                <a
+                                    href="https://izolate.net/posts/build-your-own-static-site-generator"
+                                    >Build your own static site generator
+                                    (because why not?)</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://1px.dev/posts/a-static-site-generator-in-100-lines-of-python/"
+                                    >A static site generator in 100 lines of
+                                    Python</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://herluf-ba.github.io/writing-a-static-site-generator-in-a-single-file.html"
+                                    >Writing a static site generator in a single
+                                    file</a
+                                >
+                            </li>
+                            <li>
+                                <a href="https://github.com/anna-ssg/anna"
+                                    >Anna :: A lightning-fast static site
+                                    generator written in Go</a
+                                >
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        If you have a Raspberry Pi, or a credit card that makes
+                        you eligible for
+                        <a href="https://www.oracle.com/cloud/free"
+                            >Oracle's Always Free tier</a
+                        >, you can try self-hosting your site. Set up a reverse
+                        proxy such as
+                        <a href="https://nginx.org/en">nginx</a> or
+                        <a href="https://github.com/caddyserver/caddy">Caddy</a
+                        >, and get HTTPS working. If you need a custom domain
+                        which looks like <code>name.0xc84.fyi</code>
+
+                        <label
+                            for="sn-3"
+                            class="sidenote-toggle sidenote-number"
+                        ></label>
+                        <input
+                            type="checkbox"
+                            id="sn-3"
+                            class="sidenote-toggle"
+                        />
+                        <span class="sidenote">
+                            <a href="https://0xc84.fyi"><code>0xc84</code></a>
+                            is the hexadecimal representation of 3204, which is
+                            <a href="https://mukesh.0xc84.fyi">my</a> room
+                            number. </span
+                        >, send a message in the group chat!
+                    </li>
+                    <li>
+                        You can also look into alternative indie web protocols
+                        like <a href="https://geminiprotocol.net">Gemini</a> and
+                        try publishing your site on it.
+                        <ul>
+                            <li>
+                                <a
+                                    href="https://jonathanmh.com/p/getting-started-with-gemini/"
+                                    >Getting Started with Gemini</a
+                                >
+                            </li>
+                            <li>
+                                <a href="https://github.com/mbrubeck/agate"
+                                    >agate :: Very simple server for the Gemini
+                                    hypertext protocol</a
+                                >
+                            </li>
+                            <li>
+                                <a href="https://gmi.skyjake.fi/lagrange"
+                                    >Lagrange :: A minimalist tabbed browser to
+                                    browse the Geminispace</a
+                                >
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                Creative coding simulations
+
+                <ul>
+                    <li>
+                        <a href="https://en.wikipedia.org/wiki/Boids">Boids</a>
+                        is an algorithm that mimics the flocking behaviour of
+                        birds.
+                        <ul>
+                            <li>
+                                <a href="https://youtu.be/bqtqltqcQhw"
+                                    >Coding Adventure: Boids</a
+                                >
+                            </li>
+                            <li>
+                                <a href="https://youtu.be/mhjuuHl6qHM"
+                                    >Coding Challenge 124: Flocking
+                                    Simulation</a
+                                >
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="https://en.wikipedia.org/wiki/L-system"
+                            >L-system</a
+                        >
+                        is a way of generating complex structures from a very
+                        small set of <em>rewriting</em> rules. It was introduced
+                        by a Hungarian biologist
+                        <a
+                            href="https://en.wikipedia.org/wiki/Aristid_Lindenmayer"
+                            >Aristid Lindenmayer</a
+                        >
+                        to model how plants grow.
+                        <ul>
+                            <li>
+                                <a href="https://youtu.be/E1B4UoSQMFw"
+                                    >Coding Challenge #16: L-system Fractal
+                                    Trees</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://gpfault.net/posts/generating-trees.txt.html"
+                                    >Generating Trees and Other Interesting
+                                    Shapes With L-Systems</a
+                                >
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a
+                            href="https://en.wikipedia.org/wiki/Noita_(video_game)"
+                            >Noita</a
+                        >
+                        is a really popular game based on the falling sand style
+                        simulations. Another really popular game from the
+                        similar genre is
+                        <a
+                            href="https://play.google.com/store/apps/details?id=smellymoo.sand&hl=en-US"
+                            >sand:box</a
+                        >
+                        Android game.
+                        <ul>
+                            <li>
+                                <a href="https://youtu.be/L4u7Zy_b868"
+                                    >Coding Challenge 180: Falling Sand</a
+                                >
+                            </li>
+                            <li>
+                                <a href="https://youtu.be/VLZjd_Y1gJ8"
+                                    >Recreating Noita's Sand Simulation in C and
+                                    OpenGL</a
+                                >
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="https://en.wikipedia.org/wiki/Fractal"
+                            >Fractals</a
+                        >
+                        are patterns that show their details at every scale of
+                        magnification because it is built from smaller copies of
+                        itself.
+                        <a href="https://en.wikipedia.org/wiki/Mandelbrot_set"
+                            >Mandelbrot set</a
+                        >
+                        is a fractal made up of complex numbers using \(z
+                        \rightarrow z^2 + c\) transformation.
+                        <ul>
+                            <li>
+                                <a href="https://youtu.be/6z7GQewK-Ks"
+                                    >Coding Challenge 21: Mandelbrot Set</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="http://www.scienceandcode.com/2020/09/04/mandelbrot-set-explorer/"
+                                    >Mandelbrot Set Explorer</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://gpfault.net/posts/mandelbrot-webgl.txt.html"
+                                    >Rendering the Mandelbrot Set With WebGL</a
+                                >
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        If you find these creative coding simulation ideas
+                        really interesting, we highly recommend checking out
+                        <a href="https://natureofcode.com">Nature of Code</a>
+                        book.
+                    </li>
+                </ul>
+            </li>
+        </ol>
 
         <h2 id="resources">Additional Resources</h2>
         <p>TODO</p>
+
+        <h2 id="ai">AI Disclosure</h2>
+        <p></p>
     </body>
 </html>
