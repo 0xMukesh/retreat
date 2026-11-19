@@ -26,32 +26,78 @@
         />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-            name="twitter:description"
-            content="A mini programming retreat-esque event over the Winter of '26"
-        />
     </head>
     <body>
         <h1>Winter Programming Retreat</h1>
         <p class="author">November 18, 2026</p>
 
         <nav role="navigation" class="toc">
-            <h2>Contents</h2>
-            <ol>
-                <li><a href="#belief">Belief</a></li>
-                <li><a href="#primer">Primer</a></li>
-                <li>
-                    <a href="#programming-retreat"
-                        >What does "programming retreat" mean?</a
-                    >
-                </li>
-                <li>
-                    <a href="#ideas">What can I work on?</a>
-                </li>
-                <li><a href="#ai">AI Disclosure</a></li>
-            </ol>
+            <details>
+                <summary>Contents</summary>
+                <ol>
+                    <li><a href="#belief">Belief</a></li>
+                    <li><a href="#primer">Primer</a></li>
+                    <li>
+                        <a href="#programming-retreat"
+                            >What does "programming retreat" mean?</a
+                        >
+                    </li>
+                    <li>
+                        <a href="#ideas">What can I work on?</a>
+                        <ol>
+                            <li>
+                                <a href="#personal-site"
+                                    >Making your own personal site</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#creative-coding">Creative coding</a>
+                                <ol>
+                                    <li><a href="#boids">Boids</a></li>
+                                    <li><a href="#l-system">L-system</a></li>
+                                    <li>
+                                        <a href="#falling-sand"
+                                            >Falling sand simulation</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="#mandelbrot"
+                                            >Mandelbrot set explorer</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="#procedural-generation"
+                                            >Procedural generation algorithms</a
+                                        >
+                                    </li>
+                                </ol>
+                            </li>
+                            <li>
+                                <a href="#computer-graphics"
+                                    >Computer graphics</a
+                                >
+                                <ol>
+                                    <li>
+                                        <a href="#rasterization"
+                                            >Rasterization</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a href="#ray-tracing">Ray Tracing</a>
+                                    </li>
+                                    <li>
+                                        <a href="#ray-casting">Ray Casting</a>
+                                    </li>
+                                    <li>
+                                        <a href="#ray-marching">Ray Marching</a>
+                                    </li>
+                                </ol>
+                            </li>
+                        </ol>
+                    </li>
+                    <li><a href="#ai">AI Disclosure</a></li>
+                </ol>
+            </details>
         </nav>
 
         <h2 id="belief">Belief</h2>
@@ -154,489 +200,667 @@
             to drop a message in the group chat so that we can help you out!
         </p>
 
-        <ol>
+        <h3 id="personal-site">Making your own personal website</h3>
+        <p>
+            Building a personal website, which also acts as your blog, is a
+            simple and enjoyable way to get started with programming. All you
+            need to get started is HTML, CSS, and JS, and a GitHub account to
+            host it on
+            <a href="https://docs.github.com/en/pages">GitHub Pages</a>.
+            <a href="https://www.theodinproject.com">The Odin Project</a>
+            is a really good resource to learn the fundamentals of web
+            development.
+        </p>
+        <p>
+            Apart from programming, there has been a recent resurgence of
+            <a href="https://indieweb.org">Indie Web</a> movement, thanks to
+            platforms like <a href="https://neocities.org">Neocities</a>. If you
+            are curious to know more about this, we highly recommend checking
+            out this really awesome Bangalore-based community called
+            <a href="https://blr.indiewebclub.org">IndieWebClub BLR</a>. There
+            is also a search engine which indexes over such indie websites
+            specifically: <a href="https://wiby.me">Wiby</a>.
+        </p>
+        <p>
+            If you have previously used frameworks like
+            <a href="https://gohugo.io">Hugo</a> or
+            <a href="https://www.gatsbyjs.com">Gatsby</a> then you can try
+            building a minimal
+            <a href="https://en.wikipedia.org/wiki/Static_site_generator"
+                >SSG</a
+            >
+            of your own.
+        </p>
+        <ul>
             <li>
-                Making your own personal website
-                <ul>
-                    <li>
-                        Building a personal website, which also acts as your
-                        blog, is a simple and enjoyable way to get started with
-                        programming. All you need to get started is HTML, CSS,
-                        and JS, and a GitHub account to host it on
-                        <a href="https://docs.github.com/en/pages"
-                            >GitHub Pages</a
-                        >.
-                        <a href="https://www.theodinproject.com"
-                            >The Odin Project</a
-                        >
-                        is a really good resource to learn the fundamentals of
-                        web development.
-                    </li>
-                    <li>
-                        Apart from programming, there has been a recent
-                        resurgence of
-                        <a href="https://indieweb.org">Indie Web</a> movement,
-                        thanks to platforms like
-                        <a href="https://neocities.org">Neocities</a>. If you
-                        are curious to know more about this, we highly recommend
-                        checking out this really awesome Bangalore-based
-                        community called
-                        <a href="https://blr.indiewebclub.org"
-                            >IndieWebClub BLR</a
-                        >. There is also a search engine which indexes over such
-                        indie websites specifically:
-                        <a href="https://wiby.me">Wiby</a>.
-                    </li>
-                    <li>
-                        If you have previously used frameworks like
-                        <a href="https://gohugo.io">Hugo</a> or
-                        <a href="https://www.gatsbyjs.com">Gatsby</a> then you
-                        can try building a minimal
-                        <a
-                            href="https://en.wikipedia.org/wiki/Static_site_generator"
-                            >SSG</a
-                        >
-                        of your own.
-
-                        <ul>
-                            <li>
-                                <a
-                                    href="https://izolate.net/posts/build-your-own-static-site-generator"
-                                    >Build your own static site generator
-                                    (because why not?)</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="https://1px.dev/posts/a-static-site-generator-in-100-lines-of-python/"
-                                    >A static site generator in 100 lines of
-                                    Python</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="https://herluf-ba.github.io/writing-a-static-site-generator-in-a-single-file.html"
-                                    >Writing a static site generator in a single
-                                    file</a
-                                >
-                            </li>
-                            <li>
-                                <a href="https://github.com/anna-ssg/anna"
-                                    >Anna :: A lightning-fast static site
-                                    generator written in Go</a
-                                >
-                            </li>
-                        </ul>
-                    </li>
-                    <li>
-                        If you have a Raspberry Pi, or a credit card that makes
-                        you eligible for
-                        <a href="https://www.oracle.com/cloud/free"
-                            >Oracle's Always Free tier</a
-                        >, you can try self-hosting your site. Set up a reverse
-                        proxy such as
-                        <a href="https://nginx.org/en">nginx</a> or
-                        <a href="https://github.com/caddyserver/caddy">Caddy</a
-                        >, and get HTTPS working. If you need a custom domain
-                        which looks like <code>name.0xc84.fyi</code>
-
-                        <label
-                            for="sn-3"
-                            class="sidenote-toggle sidenote-number"
-                        ></label>
-                        <input
-                            type="checkbox"
-                            id="sn-3"
-                            class="sidenote-toggle"
-                        />
-                        <span class="sidenote">
-                            <a href="https://0xc84.fyi"><code>0xc84</code></a>
-                            is the hexadecimal representation of 3204, which is
-                            <a href="https://mukesh.0xc84.fyi">my</a> room
-                            number. </span
-                        >, send a message in the group chat!
-                    </li>
-                    <li>
-                        You can also look into alternative indie web protocols
-                        like <a href="https://geminiprotocol.net">Gemini</a> and
-                        try publishing your site on it.
-                        <ul>
-                            <li>
-                                <a
-                                    href="https://jonathanmh.com/p/getting-started-with-gemini/"
-                                    >Getting Started with Gemini</a
-                                >
-                            </li>
-                            <li>
-                                <a href="https://github.com/mbrubeck/agate"
-                                    >agate :: Very simple server for the Gemini
-                                    hypertext protocol</a
-                                >
-                            </li>
-                            <li>
-                                <a href="https://gmi.skyjake.fi/lagrange"
-                                    >Lagrange :: A minimalist browser for
-                                    exploring the Geminispace</a
-                                >
-                            </li>
-                        </ul>
-                    </li>
-                </ul>
+                <a
+                    href="https://izolate.net/posts/build-your-own-static-site-generator"
+                    >Build your own static site generator (because why not?)</a
+                >
             </li>
             <li>
-                Creative coding
-                <ul>
-                    <li>
-                        The core idea of creative coding is to create something
-                        expressive, as the name suggests. The expression can
-                        take many forms like visualizing mathematical concepts
-                        or creating something called "<a
-                            href="https://en.wikipedia.org/wiki/Demoscene"
-                            >demos</a
-                        >"
-
-                        <label
-                            for="sn-4"
-                            class="sidenote-toggle sidenote-number"
-                        ></label>
-                        <input
-                            type="checkbox"
-                            id="sn-4"
-                            class="sidenote-toggle"
-                        />
-                        <span class="sidenote"
-                            >If you are curious about the demoscene ecosystem,
-                            check out
-                            <a href="https://pouet.net">pouët.net</a> and
-                            <a href="https://demozoo.org">demozoo</a>.</span
-                        >
-
-                        , which are self-contained audiovisual programs created
-                        to produce impressive visual presentations with the most
-                        amount of constraints, either in terms of hardware or
-                        program size.
-                    </li>
-                    <li>
-                        A great example of a demo is
-                        <a href="https://www.pouet.net/prod.php?which=12036"
-                            >.kkrieger</a
-                        >, a 3D first-person shooter that fits into a 96 KB
-                        executable. Its textures and other assets are
-                        procedurally generated when the game starts, using a
-                        tool called
-                        <a href="https://github.com/jaromil/kkrieger-werkkzeug3"
-                            >.werkkzeug3</a
-                        >.
-
-                        <label
-                            for="sn-5"
-                            class="sidenote-toggle sidenote-number"
-                        ></label>
-                        <input
-                            type="checkbox"
-                            id="sn-5"
-                            class="sidenote-toggle"
-                        />
-                        <span class="sidenote"
-                            >Check
-                            <a
-                                href="https://newsroom.activisionblizzard.com/p/a-brief-history-of-the-worlds-smallest"
-                                >this</a
-                            >
-                            article by Blizzard for further details.
-                        </span>
-                    </li>
-                    <li>
-                        If you would like to try demoscene-related projects,
-                        take a look at the "<a
-                            href="https://github.com/psenough/teach_yourself_demoscene_in_14_days"
-                            >Teach Yourself Demoscene in 14 Days</a
-                        >" guide and
-                        <a href="https://www.youtube.com/@lftkryo"
-                            >Linus Åkesson</a
-                        >'s YouTube channel. You could also explore the
-                        fantasy-console ecosystem, including tools like
-                        <a href="https://www.lexaloffle.com/pico-8.php"
-                            >PICO-8</a
-                        >
-                        and <a href="https://tic80.com">TIC-80</a>.
-                    </li>
-                    <li>
-                        Most of the ideas mentioned below focus on visualizing
-                        mathematical concepts or models, and we discovered many
-                        of them through
-                        <a href="https://thecodingtrain.com">The Coding Train</a
-                        >'s YouTube channel. Many of the tutorials use
-                        <a href="https://p5js.org">p5.js</a>. If you’re new to
-                        p5.js, check out this playlist to get started:
-                        <a
-                            href="https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA"
-                            >Start learning here!</a
-                        >
-                    </li>
-                    <li>
-                        <a href="https://en.wikipedia.org/wiki/Boids">Boids</a>
-                        is an algorithm that simulates the flocking behavior of
-                        birds.
-                        <ul>
-                            <li>
-                                <a href="https://youtu.be/bqtqltqcQhw"
-                                    >Coding Adventure: Boids</a
-                                >
-                            </li>
-                            <li>
-                                <a href="https://youtu.be/mhjuuHl6qHM"
-                                    >Coding Challenge 124: Flocking
-                                    Simulation</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="https://spicyyoghurt.com/tutorials/javascript/boids-flocking-simulation"
-                                    >Simulate a flock of birds with boids in
-                                    JavaScript
-                                </a>
-                            </li>
-                        </ul>
-                    </li>
-                    <li>
-                        An
-                        <a href="https://en.wikipedia.org/wiki/L-system"
-                            >L-system</a
-                        >
-                        is a method for generating complex structures from a
-                        small set of rewriting rules. Hungarian biologist
-                        <a
-                            href="https://en.wikipedia.org/wiki/Aristid_Lindenmayer"
-                            >Aristid Lindenmayer</a
-                        >
-                        introduced it to model plant growth.
-                        <ul>
-                            <li>
-                                <a href="https://youtu.be/E1B4UoSQMFw"
-                                    >Coding Challenge #16: L-system Fractal
-                                    Trees</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="https://gpfault.net/posts/generating-trees.txt.html"
-                                    >Generating Trees and Other Interesting
-                                    Shapes With L-Systems</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="https://rodstephensbooks.com/l_systems_plus.html"
-                                    >Use improved L-systems to draw more
-                                    fractals in Python</a
-                                >
-                            </li>
-                        </ul>
-                    </li>
-                    <li>
-                        A
-                        <a
-                            href="https://en.wikipedia.org/wiki/Falling-sand_game"
-                            >falling-sand simulation</a
-                        >
-                        models how particles such as sand, water, fire, and wood
-                        move and interact according to a set of simple rules.
-                        It's a fun, relatively simple type of
-                        <a
-                            href="https://en.wikipedia.org/wiki/Cellular_automaton"
-                            >cellular automaton</a
-                        >
-                        to implement.
-                        <a
-                            href="https://en.wikipedia.org/wiki/Noita_(video_game)"
-                            >Noita</a
-                        >
-                        is a popular game built around this kind of simulation.
-                        Another game in the genre is
-                        <a
-                            href="https://play.google.com/store/apps/details?id=smellymoo.sand&hl=en-US"
-                            >sand:box</a
-                        >, an Android game.
-                        <ul>
-                            <li>
-                                <a href="https://youtu.be/L4u7Zy_b868"
-                                    >Coding Challenge 180: Falling Sand</a
-                                >
-                            </li>
-                            <li>
-                                <a href="https://jason.today/falling-sand"
-                                    >Making a falling sand simulator</a
-                                >
-                            </li>
-                            <li>
-                                <a href="https://jason.today/falling-improved"
-                                    >Improving the foundation of our falling
-                                    sand simulator</a
-                                >
-                            </li>
-                        </ul>
-                    </li>
-                    <li>
-                        <a href="https://en.wikipedia.org/wiki/Fractal"
-                            >Fractals</a
-                        >
-                        are patterns that reveal intricate detail at different
-                        scales, often with smaller structures resembling the
-                        larger whole.
-                        <a href="https://en.wikipedia.org/wiki/Mandelbrot_set"
-                            >Mandelbrot set</a
-                        >
-                        and
-                        <a href="https://en.wikipedia.org/wiki/Julia_set"
-                            >Julia set</a
-                        >
-                        are well-known examples of a fractal defined by
-                        iterating a transformation of complex numbers.
-                        <ul>
-                            <li>
-                                <a href="https://youtu.be/6z7GQewK-Ks"
-                                    >Coding Challenge 21: Mandelbrot Set</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="http://www.scienceandcode.com/2020/09/04/mandelbrot-set-explorer/"
-                                    >Mandelbrot Set Explorer</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="https://gpfault.net/posts/mandelbrot-webgl.txt.html"
-                                    >Rendering the Mandelbrot Set With WebGL</a
-                                >
-                            </li>
-                        </ul>
-                    </li>
-                    <li>
-                        If you have previously played open-world games like
-                        <a href="https://en.wikipedia.org/wiki/Minecraft"
-                            >Minecraft</a
-                        >
-                        and
-                        <a href="https://en.wikipedia.org/wiki/Terraria"
-                            >Terraria</a
-                        >, they use algorithms to generate the worlds on-the-fly
-                        as you play. Even games like
-                        <a
-                            href="https://en.wikipedia.org/wiki/Microsoft_Minesweeper"
-                            >Microsoft Minesweeper</a
-                        >
-                        use similar algorithms to place the mines randomly. Such
-                        kind of algorithms are commonly referred to as
-                        <a
-                            href="https://en.wikipedia.org/wiki/Procedural_generation"
-                            >procedural generation</a
-                        >
-                        algorithms.
-                        <a href="https://en.wikipedia.org/wiki/Perlin_noise"
-                            >Perlin noise</a
-                        >
-                        and
-                        <a href="https://github.com/mxgmn/WaveFunctionCollapse"
-                            >Wave function collapse</a
-                        >
-                        are some of the most common techniques used in
-                        procedural generation algorithms.
-
-                        <ul>
-                            <li>
-                                <a
-                                    href="https://youtube.com/playlist?list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD"
-                                    >What is Perlin Noise?</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="https://gpfault.net/posts/perlin-noise.txt.html"
-                                    >Using Perlin Noise to Generate 2D Terrain
-                                    and Water</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="https://www.redblobgames.com/maps/terrain-from-noise"
-                                    >Making maps with noise functions</a
-                                >
-                            </li>
-                            <li>
-                                <a href="https://youtu.be/rI_y2GAlQFM"
-                                    >Coding Challenge 171: Wave Function
-                                    Collapse</a
-                                >
-                            </li>
-                            <li>
-                                <a href="https://youtu.be/5iSAvzU2WYY"
-                                    >Coding Challenge 186: Wave Function
-                                    Collapse</a
-                                >
-                                (Overlapping model)
-                            </li>
-                            <li>
-                                <a
-                                    href="https://www.gridbugs.org/wave-function-collapse"
-                                    >Procedural Generation with Wave Function
-                                    Collapse</a
-                                >
-                            </li>
-                        </ul>
-                    </li>
-                    <li>
-                        If you find these creative coding simulation ideas
-                        really interesting, we highly recommend checking out
-                        <a href="https://natureofcode.com">Nature of Code</a>
-                        book.
-                    </li>
-                </ul>
+                <a
+                    href="https://1px.dev/posts/a-static-site-generator-in-100-lines-of-python/"
+                    >A static site generator in 100 lines of Python</a
+                >
             </li>
             <li>
-                Others
-                <ul>
-                    <li>
-                        These are some ideas that don't really fit any of the
-                        above categories but still interesting enough to be
-                        included.
-                    </li>
-                    <li>
-                        A chess engine is a great example of a project that's
-                        simple enough to get started with but deep enough to
-                        explore for a long time. You can build a minimal engine,
-                        add a
-                        <a href="https://chessprogramming.org/UCI">UCI</a>
-                        interface, and connect it to
-                        <a href="https://lichess.org">Lichess</a> via
-                        <a
-                            href="https://github.com/lichess-bot-devs/lichess-bot"
-                            >lichess-bot</a
-                        >, allowing people to play against it through Lichess.
-                        <ul>
-                            <li>
-                                <a
-                                    href="https://healeycodes.com/building-my-own-chess-engine"
-                                    >Building My Own Chess Engine</a
-                                >
-                            </li>
-                            <li>
-                                <a href="https://www.dogeystamp.com/chess0/"
-                                    >Chess engine, pt. 0: Index</a
-                                >
-                            </li>
-                            <li>
-                                <a
-                                    href="https://chessprogramming.org/Getting_Started"
-                                    >Chess Programming :: Getting Started</a
-                                >
-                            </li>
-                        </ul>
-                    </li>
-                </ul>
+                <a
+                    href="https://herluf-ba.github.io/writing-a-static-site-generator-in-a-single-file.html"
+                    >Writing a static site generator in a single file</a
+                >
             </li>
-        </ol>
+            <li>
+                <a href="https://github.com/anna-ssg/anna"
+                    >Anna :: A lightning-fast static site generator written in
+                    Go</a
+                >
+            </li>
+        </ul>
+        <p>
+            If you have a Raspberry Pi, or a credit card that makes you eligible
+            for
+            <a href="https://www.oracle.com/cloud/free"
+                >Oracle's Always Free tier</a
+            >, you can try self-hosting your site. Set up a reverse proxy such
+            as <a href="https://nginx.org/en">nginx</a> or
+            <a href="https://github.com/caddyserver/caddy">Caddy</a>, and get
+            HTTPS working. If you need a custom domain which looks like
+            <code>name.0xc84.fyi</code>
+
+            <label for="sn-3" class="sidenote-toggle sidenote-number"></label>
+            <input type="checkbox" id="sn-3" class="sidenote-toggle" />
+            <span class="sidenote">
+                <a href="https://0xc84.fyi"><code>0xc84</code></a>
+                is the hexadecimal representation of 3204, which is
+                <a href="https://mukesh.0xc84.fyi">my</a> room number. </span
+            >, send a message in the group chat!
+        </p>
+        <p>
+            You can also look into alternative indie web protocols like
+            <a href="https://geminiprotocol.net">Gemini</a> and try publishing
+            your site on it.
+        </p>
+        <ul>
+            <li>
+                <a href="https://jonathanmh.com/p/getting-started-with-gemini/"
+                    >Getting Started with Gemini</a
+                >
+            </li>
+            <li>
+                <a href="https://github.com/mbrubeck/agate"
+                    >agate :: Very simple server for the Gemini hypertext
+                    protocol</a
+                >
+            </li>
+            <li>
+                <a href="https://gmi.skyjake.fi/lagrange"
+                    >Lagrange :: A minimalist browser for exploring the
+                    Geminispace</a
+                >
+            </li>
+        </ul>
+
+        <h3 id="creative-coding">Creative Coding</h3>
+        <p>
+            The core idea of creative coding is to create something expressive,
+            as the name suggests. The expression can take many forms like
+            visualizing mathematical concepts or creating something called "<a
+                href="https://en.wikipedia.org/wiki/Demoscene"
+                >demos</a
+            >"
+
+            <label for="sn-4" class="sidenote-toggle sidenote-number"></label>
+            <input type="checkbox" id="sn-4" class="sidenote-toggle" />
+            <span class="sidenote"
+                >If you are curious about the demoscene ecosystem, check out
+                <a href="https://pouet.net">pouët.net</a> and
+                <a href="https://demozoo.org">demozoo</a>.</span
+            >
+
+            , which are self-contained audiovisual programs created to produce
+            impressive visual presentations with the most amount of constraints,
+            either in terms of hardware or program size.
+        </p>
+        <p>
+            A great example of a demo is
+            <a href="https://www.pouet.net/prod.php?which=12036">.kkrieger</a>,
+            a 3D first-person shooter that fits into a 96 KB executable. Its
+            textures and other assets are procedurally generated when the game
+            starts, using a tool called
+            <a href="https://github.com/jaromil/kkrieger-werkkzeug3"
+                >.werkkzeug3</a
+            >.
+
+            <label for="sn-5" class="sidenote-toggle sidenote-number"></label>
+            <input type="checkbox" id="sn-5" class="sidenote-toggle" />
+            <span class="sidenote"
+                >Check
+                <a
+                    href="https://newsroom.activisionblizzard.com/p/a-brief-history-of-the-worlds-smallest"
+                    >this</a
+                >
+                article by Blizzard for further details.
+            </span>
+
+            It is very surprising how good its FPS is. Check its gameplay over
+            <a href="https://youtu.be/2NBG-sKFaB0">here</a>.
+        </p>
+        <p>
+            If you would like to try demoscene-related projects, take a look at
+            the "<a
+                href="https://github.com/psenough/teach_yourself_demoscene_in_14_days"
+                >Teach Yourself Demoscene in 14 Days</a
+            >" guide and
+            <a href="https://www.youtube.com/@lftkryo">Linus Åkesson</a>'s
+            YouTube channel. You could also explore the fantasy-console
+            ecosystem, including tools like
+            <a href="https://www.lexaloffle.com/pico-8.php">PICO-8</a>
+            and <a href="https://tic80.com">TIC-80</a>.
+        </p>
+        <p>
+            Most of the ideas mentioned below focus on visualizing mathematical
+            concepts or models, and we discovered many of them through
+            <a href="https://thecodingtrain.com">The Coding Train</a>'s YouTube
+            channel. Many of the tutorials use
+            <a href="https://p5js.org">p5.js</a>. If you’re new to p5.js, check
+            out this playlist to get started:
+            <a
+                href="https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA"
+                >Start learning here!</a
+            >
+        </p>
+
+        <h4 id="boids">Boids</h4>
+        <p>
+            <a href="https://en.wikipedia.org/wiki/Boids">Boids</a> is an
+            algorithm that simulates the flocking behavior of birds.
+        </p>
+
+        <br />
+
+        <figure>
+            <img src="./assets/boids.gif" />
+            <figcaption>
+                Boids Simulation. Credits:
+                <a
+                    href="https://blog.yarsalabs.com/flock-simulation-using-boids-in-unity"
+                >
+                    Anuj Shrestha</a
+                >
+            </figcaption>
+        </figure>
+
+        <ul>
+            <li>
+                <a href="https://youtu.be/bqtqltqcQhw"
+                    >Coding Adventure: Boids</a
+                >
+            </li>
+            <li>
+                <a href="https://youtu.be/mhjuuHl6qHM"
+                    >Coding Challenge 124: Flocking Simulation</a
+                >
+            </li>
+            <li>
+                <a
+                    href="https://spicyyoghurt.com/tutorials/javascript/boids-flocking-simulation"
+                    >Simulate a flock of birds with boids in JavaScript
+                </a>
+            </li>
+        </ul>
+
+        <h4 id="l-system">L-system</h4>
+        <p>
+            An
+            <a href="https://en.wikipedia.org/wiki/L-system">L-system</a>
+            is a method for generating complex structures from a small set of
+            rewriting rules. Hungarian biologist
+            <a href="https://en.wikipedia.org/wiki/Aristid_Lindenmayer"
+                >Aristid Lindenmayer</a
+            >
+            introduced it to model plant growth.
+        </p>
+
+        <br />
+
+        <center>
+            <figure>
+                <img src="./assets/l-system.gif" />
+                <figcaption>
+                    Plant growth simulated using L-system. Credits:
+                    <a href="https://ameya98.github.io/WebPPL/generative_art">
+                        Ameya Daigavane</a
+                    >
+                </figcaption>
+            </figure>
+        </center>
+
+        <ul>
+            <li>
+                <a href="https://youtu.be/E1B4UoSQMFw"
+                    >Coding Challenge #16: L-system Fractal Trees</a
+                >
+            </li>
+            <li>
+                <a href="https://gpfault.net/posts/generating-trees.txt.html"
+                    >Generating Trees and Other Interesting Shapes With
+                    L-Systems</a
+                >
+            </li>
+            <li>
+                <a href="https://rodstephensbooks.com/l_systems_plus.html"
+                    >Use improved L-systems to draw more fractals in Python</a
+                >
+            </li>
+        </ul>
+
+        <h4 id="falling-sand">Falling sand simulation</h4>
+        <p>
+            A
+            <a href="https://en.wikipedia.org/wiki/Falling-sand_game"
+                >falling-sand simulation</a
+            >
+            models how particles such as sand, water, fire, and wood move and
+            interact according to a set of simple rules. It's a fun, relatively
+            simple type of
+            <a href="https://en.wikipedia.org/wiki/Cellular_automaton"
+                >cellular automaton</a
+            >
+            to implement.
+            <a href="https://en.wikipedia.org/wiki/Noita_(video_game)">Noita</a>
+            is a popular game built around this kind of simulation. Another game
+            in the genre is
+            <a
+                href="https://play.google.com/store/apps/details?id=smellymoo.sand&hl=en-US"
+                >sand:box</a
+            >, an Android game.
+        </p>
+
+        <br />
+
+        <center>
+            <figure>
+                <img src="./assets/sandbox.gif" />
+                <figcaption>
+                    Sandbox made using
+                    <a href="https://github.com/0xmukesh/oasis">Oasis</a>
+                </figcaption>
+            </figure>
+        </center>
+
+        <ul>
+            <li>
+                <a href="https://youtu.be/L4u7Zy_b868"
+                    >Coding Challenge 180: Falling Sand</a
+                >
+            </li>
+            <li>
+                <a href="https://jason.today/falling-sand"
+                    >Making a falling sand simulator</a
+                >
+            </li>
+            <li>
+                <a href="https://jason.today/falling-improved"
+                    >Improving the foundation of our falling sand simulator</a
+                >
+            </li>
+        </ul>
+
+        <h4 id="mandelbrot">Mandelbrot set explorer</h4>
+        <p>
+            <a href="https://en.wikipedia.org/wiki/Fractal">Fractals</a>
+            are patterns that reveal intricate detail at different scales, often
+            with smaller structures resembling the larger whole.
+            <a href="https://en.wikipedia.org/wiki/Mandelbrot_set"
+                >Mandelbrot set</a
+            >
+            and
+            <a href="https://en.wikipedia.org/wiki/Julia_set">Julia set</a>
+            are well-known examples of a fractal defined by iterating a
+            transformation of complex numbers.
+        </p>
+
+        <br />
+
+        <center>
+            <figure>
+                <img src="./assets/julia.png" />
+                <figcaption>
+                    Julia set visualization. Credits:
+                    <a href="https://github.com/brn-dev/FractalVisualizer"
+                        >Dominik Baron</a
+                    >
+                </figcaption>
+            </figure>
+        </center>
+
+        <ul>
+            <li>
+                <a href="https://youtu.be/6z7GQewK-Ks"
+                    >Coding Challenge 21: Mandelbrot Set</a
+                >
+            </li>
+            <li>
+                <a
+                    href="http://www.scienceandcode.com/2020/09/04/mandelbrot-set-explorer/"
+                    >Mandelbrot Set Explorer</a
+                >
+            </li>
+            <li>
+                <a href="https://gpfault.net/posts/mandelbrot-webgl.txt.html"
+                    >Rendering the Mandelbrot Set With WebGL</a
+                >
+            </li>
+        </ul>
+
+        <h4 id="procedural-generation">Procedural generation algorithms</h4>
+        <p>
+            If you have previously played open-world games like
+            <a href="https://en.wikipedia.org/wiki/Minecraft">Minecraft</a>
+            and
+            <a href="https://en.wikipedia.org/wiki/Terraria">Terraria</a>, they
+            use algorithms to generate the worlds on-the-fly as you play. Even
+            games like
+            <a href="https://en.wikipedia.org/wiki/Microsoft_Minesweeper"
+                >Microsoft Minesweeper</a
+            >
+            use similar algorithms to place the mines randomly. Such kind of
+            algorithms are commonly referred to as
+            <a href="https://en.wikipedia.org/wiki/Procedural_generation"
+                >procedural generation</a
+            >
+            algorithms.
+            <a href="https://en.wikipedia.org/wiki/Perlin_noise"
+                >Perlin noise</a
+            >
+            and
+            <a href="https://github.com/mxgmn/WaveFunctionCollapse"
+                >Wave function collapse</a
+            >
+            are some of the most common techniques used in procedural generation
+            algorithms.
+        </p>
+
+        <br />
+
+        <center>
+            <figure>
+                <img src="./assets/wfc.gif" />
+                <figcaption>
+                    Wave function collapse generation visualization. Credits:
+                    <a href="https://github.com/mxgmn/WaveFunctionCollapse"
+                        >Maxim Gumin</a
+                    >
+                </figcaption>
+            </figure>
+        </center>
+
+        <ul>
+            <li>
+                <a
+                    href="https://youtube.com/playlist?list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD"
+                    >What is Perlin Noise?</a
+                >
+            </li>
+            <li>
+                <a href="https://gpfault.net/posts/perlin-noise.txt.html"
+                    >Using Perlin Noise to Generate 2D Terrain and Water</a
+                >
+            </li>
+            <li>
+                <a href="https://www.redblobgames.com/maps/terrain-from-noise"
+                    >Making maps with noise functions</a
+                >
+            </li>
+            <li>
+                <a href="https://github.com/mxgmn/WaveFunctionCollapse"
+                    >Maxim Gumin :: WaveFunctionCollapse</a
+                >
+            </li>
+            <li>
+                <a href="https://youtu.be/rI_y2GAlQFM"
+                    >Coding Challenge 171: Wave Function Collapse</a
+                >
+            </li>
+            <li>
+                <a href="https://youtu.be/5iSAvzU2WYY"
+                    >Coding Challenge 186: Wave Function Collapse</a
+                >
+                (Overlapping model)
+            </li>
+            <li>
+                <a href="https://www.gridbugs.org/wave-function-collapse"
+                    >Procedural Generation with Wave Function Collapse</a
+                >
+            </li>
+        </ul>
+
+        <p>
+            If you find these creative coding simulation ideas really
+            interesting, we highly recommend checking out
+            <a href="https://natureofcode.com">Nature of Code</a>
+            book.
+        </p>
+
+        <h3 id="computer-graphics">Computer Graphics</h3>
+        <p>
+            Computer graphics has a really long history of graphics APIs, each
+            with its own convoluted ecosystem and learning curve. Most of them
+            are quite difficult to understand and get used to as a beginner.
+            Some of the most popular graphics APIs are
+            <a href="https://opengl.org">OpenGL</a>,
+            <a href="https://vulkan.org">Vulkan</a>,
+            <a href="https://en.wikipedia.org/wiki/DirectX">DirectX</a>
+            and
+            <a href="https://developer.apple.com/metal">Metal</a>.
+        </p>
+        <p>
+            Instead, the next few ideas focus on exploring different rendering
+            techniques by implementing them from scratch, without using graphics
+            APIs or libraries and using the CPU for rendering. This might sound
+            silly, but it helps in removing a lot of the complexity that gets
+            added due to the graphics APIs and their ecosystem.
+        </p>
+        <p>
+            <a href="https://www.youtube.com/@TsodingDaily">Tsoding</a>
+            has a wonderful stream on the topic of software rendering:
+            <a href="https://youtu.be/maSIQg8IFRI"
+                >3D Software Rendering in 2025</a
+            >
+            and also a really minimal 2D graphics library called
+            <a href="https://github.com/tsoding/olive.c"><code>olive.c</code></a
+            >.
+
+            <label for="sn-6" class="sidenote-toggle sidenote-number"></label>
+            <input type="checkbox" id="sn-6" class="sidenote-toggle" />
+            <span class="sidenote"
+                >If you are curious, check
+                <a
+                    href="https://youtube.com/playlist?list=PLpM-Dvs8t0VaOBDp6cVRLBScgSJ2L8blq"
+                    >this</a
+                >
+                playlist where he develops his software-rendered 3D game.
+            </span>
+        </p>
+
+        <h4 id="rasterization">Rasterization</h4>
+        <p>
+            <a href="https://en.wikipedia.org/wiki/Rasterisation"
+                >Rasterization</a
+            >
+            is a fundamental computer-graphics technique that converts geometric
+            shapes into fragments, which can be then drawn as pixels on a
+            screen. A classic example of a rasterizing algorithm is
+            <a href="https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm"
+                >Bresenham's line algorithm</a
+            >
+            which selects a sequence of pixels that forms the closest
+            approximation of a straight line drawn between two points, using
+            only integer arithmetic. A good project idea which helps in
+            understanding more about rasterization is making a small 3D
+            renderer.
+        </p>
+
+        <ul>
+            <li>
+                <a href="https://haqr.eu/tinyrenderer"
+                    >Software rendering in 500 lines of bare C++</a
+                >
+            </li>
+            <li>
+                Rasterization section of "<a
+                    href="https://gabrielgambetta.com/computer-graphics-from-scratch"
+                    >Computer Graphics from Scratch</a
+                >" book
+            </li>
+            <li>
+                <a href="https://youtu.be/yyJ-hdISgnw"
+                    >Coding Adventure: Software Rasterizer</a
+                >
+            </li>
+        </ul>
+
+        <h4 id="ray-tracing">Ray Tracing</h4>
+        <p>
+            <a href="https://en.wikipedia.org/wiki/Ray_tracing_(graphics)"
+                >Ray Tracing</a
+            >
+            is a computer-graphics technique that generates an image by tracing
+            light paths through a scene and calculating how they interact with
+            the different objects. This is used to create realistic effects such
+            as reflections and shadows.
+        </p>
+        <ul>
+            <li>
+                <a
+                    href="https://raytracing.github.io/books/RayTracingInOneWeekend.html"
+                    >Ray Tracing in One Weekend</a
+                >
+            </li>
+            <li>
+                <a href="http://raytracerchallenge.com"
+                    >The Ray Tracer Challenge</a
+                >
+            </li>
+            <li>
+                <a href="https://youtu.be/Qz0KTGYJtUk"
+                    >Coding Adventure: Ray Tracing</a
+                >
+            </li>
+            <li>
+                <a href="https://hadryansalles.github.io/ray-tracing-20-minutes"
+                    >Ray Tracing in 20 Minutes</a
+                >
+            </li>
+        </ul>
+
+        <h4 id="ray-casting">Ray Casting</h4>
+        <p>
+            <a href="https://en.wikipedia.org/wiki/Ray_casting">Ray Casting</a>
+            is similar to ray tracing, but the techniques differ in how they use
+            rays. In ray casting, one ray is sent through each pixel to find the
+            nearest object and determine its color. In ray tracing, additional
+            rays are cast from the point where the primary ray hits an object to
+            model effects such as reflections and shadows. One of the most
+            famous implementations of ray casting is
+            <a href="https://en.wikipedia.org/wiki/Wolfenstein_3D"
+                >Wolfenstein 3D</a
+            >'s ray caster, which is how it gets its 2.5D visuals.
+        </p>
+        <ul>
+            <li>
+                <a href="https://lodev.org/cgtutor/raycasting.html"
+                    >Lode's Computer Graphics Tutorial :: Raycasting</a
+                >
+            </li>
+            <li>
+                <a href="https://youtu.be/K1xEkA46CuM"
+                    >3D in TypeScript using Ray Casting</a
+                >
+            </li>
+            <li>
+                <a
+                    href="https://timallanwheeler.com/blog/2023/04/01/wolfenstein-3d-raycasting-in-c"
+                    >Wolfenstein 3D Raycasting in C</a
+                >
+            </li>
+            <li>
+                <a
+                    href="https://permadi.com/1996/05/ray-casting-tutorial-table-of-contents"
+                    >F. Permadi :: Ray-Casting Tutorial</a
+                >
+            </li>
+            <li>
+                <a
+                    href="https://wynnliam.github.io/raycaster/news/tutorial/2019/03/23/raycaster-part-01.html"
+                    >Implementing a Ray Caster Part 1: Basic Wall Rendering</a
+                >
+            </li>
+        </ul>
+
+        <h4 id="ray-marching">Ray Marching</h4>
+        <p>
+            <a href="https://en.wikipedia.org/wiki/Ray_marching"
+                >Ray marching</a
+            >
+
+            <label for="sn-7" class="sidenote-toggle sidenote-number"></label>
+            <input type="checkbox" id="sn-7" class="sidenote-toggle" />
+            <span class="sidenote">Too many "rays", I know.</span>
+
+            is another computer-graphics technique that is especially useful for
+            rendering shapes which don't have a
+            <em>simple</em> ray-surface intersection formula. In ray tracing and
+            ray casting, we use ray-surface intersection formula to figure out
+            whether the line intersects the object or not.
+        </p>
+        <p>
+            But not every object has neat, elegant intersection formulas,
+            especially the ones that grow out into fluid like morphs.
+
+            <label for="sn-8" class="sidenote-toggle sidenote-number"></label>
+            <input type="checkbox" id="sn-8" class="sidenote-toggle" />
+            <span class="sidenote"
+                >Check
+                <a href="https://www.shadertoy.com/view/stBXzt">this</a>
+                really cool shader on how a cube morphs into a fluid like body
+                and transitions between that state.</span
+            >
+        </p>
+        <p>
+            The idea is to advance a ray through the scene in small steps, using
+            a distance estimate to determine how far it can safely travel before
+            it might reach a surface. This continues until the ray hits a
+            surface or crosses a certain set threshold.
+        </p>
+        <ul>
+            <li>
+                <a href="https://youtu.be/Cp5WWtMoeKg"
+                    >Coding Adventure: Ray Marching</a
+                >
+            </li>
+            <li>
+                <a href="https://michaelwalczyk.com/blog-ray-marching.html"
+                    >Michael Walczyk :: Ray Marching</a
+                >
+            </li>
+            <li>
+                <a href="https://michael-crum.com/raymarching"
+                    >An Introduction to Ray Marching</a
+                >
+            </li>
+            <li>
+                <a href="https://zephyrl.github.io/SDF"
+                    >Signed Distance Field and Applications</a
+                >
+            </li>
+            <li>
+                <a href="https://github.com/electricsquare/raymarching-workshop"
+                    >Electric Square :: Ray Marching workshop</a
+                >
+            </li>
+        </ul>
 
         <h2 id="ai">AI Disclosure</h2>
         <p>
