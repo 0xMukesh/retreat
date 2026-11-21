@@ -100,7 +100,7 @@
                                 <ol>
                                     <li>
                                         <a href="#recursive-descent-parser"
-                                            >Implementing a Recursive descent
+                                            >Implementing a recursive descent
                                             parser</a
                                         >
                                     </li>
@@ -1258,6 +1258,129 @@
                 >
             </li>
         </ol>
+
+        <h4 id="tree-walking-interpreter">Tree-walking interpreter</h4>
+        <p>
+            An obvious extension of the above idea is to work on your
+            programming language with a tree-walking style evaluation strategy.
+            The idea behind a tree-walking interpreter is that after the parser
+            generates the AST, an evaluator "walks" over the "tree" and computes
+            the result of the expressions.
+        </p>
+        <p>
+            To help you get started, you can refer to these amazing books. In
+            both of these books, you implement a programming language from start
+            to end without any external libraries:
+            <a href="https://craftinginterpreters.com/the-lox-language.html"
+                >Lox</a
+            >
+            and <a href="https://monkeylang.org">Monkey</a> respectively.
+        </p>
+        <ul>
+            <li>
+                <a href="https://craftinginterpreters.com"
+                    >Crafting Interpreters</a
+                >
+                by <a href="https://journal.stuffwithstuff.com">Bob Nystrom</a>
+            </li>
+            <li>
+                <a href="https://interpreterbook.com"
+                    >Writing An Interpreter in Go</a
+                >
+                by <a href="thorstenball.com">Thorsten Ball</a>
+            </li>
+        </ul>
+        <p>
+            The second half of "Crafting Interpreters" focuses more on "Bytecode
+            virtual machine", which is related to the last sub-section in this
+            category.
+        </p>
+
+        <h4 id="brainfuck">Brainfuck interpreter</h4>
+        <p>
+            <a href="https://en.wikipedia.org/wiki/Brainfuck">Brainfuck</a> is
+            an esoteric programming language which was created to design a
+            Turing-complete language with a minimal set of features. In
+            brainfuck, there is a long memory tape (which is like your program's
+            working memory), a data pointer which stores the location of the
+            cell to which it points in the memory tape, an instruction pointer
+            which tracks the position of execution in the brainfuck program, and
+            8 different commands, namely: <code>> < + - . , [ ]</code>.
+        </p>
+        <ul>
+            <li>
+                <code>> <</code> are used to manipulate the position of the data
+                pointer by either incrementing or decrementing it by one
+                respectively.
+            </li>
+            <li>
+                <code>+ -</code> are used to manipulate the value of the byte at
+                data pointer by either incrementing or decrementing it by one
+                respectively.
+            </li>
+            <li>
+                <code>. ,</code> are used to interact with standard output /
+                input respectively. <code>.</code> prints the byte at the data
+                pointer to standard output. <code>,</code> accepts on byte from
+                standard input and stores it at the data pointer.
+            </li>
+            <li>
+                <code>[ ]</code> are used to design loops. Loops are Brainfuck
+                are kinda similar to <code>while</code> loops in other
+                programming languages, where a condition is checked at the start
+                of every iteration and if it is false, then skip the entire body
+                of the loop and move on to the next statement; otherwise, repeat
+                the statements within the body of the loop.
+                <br />
+                Similarly, if the instruction pointer points at
+                <code>[</code> and the byte at data pointer is zero then move
+                the instruction pointer to the command after the matching
+                <code>]</code> command.
+                <br />
+                If the instruction pointer points at <code>]</code> and the byte
+                at the data pointer is non-zero, then move the instruction
+                pointer to the command after the matching
+                <code>[</code> command.
+            </li>
+        </ul>
+
+        <p>
+            A language with such a minimal set of features but still being
+            Turing-complete makes it interesting to write an interpreter because
+            it is not complicated enough to write an interpreter for it, but
+            still you can do a lot of stuff.
+        </p>
+
+        <ul>
+            <li>
+                <a
+                    href="https://ravener.is-a.dev/posts/writing-a-brainfuck-interpreter-in-python"
+                    >Ravener :: Writing a Brainfuck Interpreter in Python</a
+                >
+            </li>
+            <li>
+                <a
+                    href="https://thesharperdev.com/how-to-write-a-brainfuck-interpreter-in-c"
+                    >TheSharperDev :: How to Write a Brainfuck Interpreter in
+                    C#</a
+                >
+            </li>
+            <li>
+                <a href="https://abhinavsarkar.net/posts/brainfuck-interpreter"
+                    >Abhinav Sarkar :: Interpreting Brainfuck in Haskell</a
+                >
+            </li>
+            <li>
+                <a href="https://brainfuck.org/brainfuck.html"
+                    >Brainfuck reference</a
+                >
+            </li>
+        </ul>
+
+        <h4 id="lisp">Lisp interpreter</h4>
+        <p>TODO</p>
+
+        <h4 id="lambda-calculus">Untyped lambda calculus interpreter</h4>
 
         <h3 id="emulators-runtime-systems">Emulators and Runtime systems</h3>
         <p>TODO</p>
