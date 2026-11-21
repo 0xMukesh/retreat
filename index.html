@@ -5,13 +5,22 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>Winter Programming Retreat</title>
         <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
+
         <link rel="stylesheet" href="https://latex.vercel.app/style.css" />
+        <link
+            rel="stylesheet"
+            href="https://latex.vercel.app/prism/prism.css"
+        />
         <link rel="stylesheet" href="./global.css" />
+
+        <script src="./utils.js"></script>
         <script
             id="MathJax-script"
             async
             src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
         ></script>
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-scheme.min.js"></script>
 
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://mukesh.0xc84.fyi/retreat" />
@@ -110,14 +119,12 @@
                                         >
                                     </li>
                                     <li>
-                                        <a href="#bf-interpreter"
+                                        <a href="#brainfuck"
                                             >Brainfuck interpreter</a
                                         >
                                     </li>
                                     <li>
-                                        <a href="#lisp-interpreter"
-                                            >Lisp interpreter</a
-                                        >
+                                        <a href="#lisp">Lisp interpreter</a>
                                     </li>
                                     <li>
                                         <a href="#lambda-calculus-interpreter"
@@ -241,14 +248,9 @@
             It'll run for two weeks, from 28th November to 11th December, during
             which the participants
 
-            <label for="sn-1" class="sidenote-toggle sidenote-number"></label>
-            <input type="checkbox" id="sn-1" class="sidenote-toggle" />
-            <span class="sidenote">
-                Better referred to as hackers, in their
-                <a href="http://catb.org/~esr/jargon/html/H/hacker.html"
-                    >original meaning</a
-                >, in this context.
-            </span>
+            <side-note
+                message='Better referred to as hackers, in their <a href="http://catb.org/~esr/jargon/html/H/hacker.html">original meaning</a>, in this context.'
+            />
 
             can work on their hacks, discuss it with other fellow hackers and
             share daily logs. We <em>might</em> be giving out some
@@ -259,9 +261,7 @@
         <p>
             You need not be an expert in programming
 
-            <label for="sn-2" class="sidenote-toggle sidenote-number"></label>
-            <input type="checkbox" id="sn-2" class="sidenote-toggle" />
-            <span class="sidenote"> Truth be told, no one really is. </span>
+            <side-note message="Truth be told, no one really is." />
 
             to take part in this. All you need to have is a bit of curiosity
             towards computing and the desire to explore it.
@@ -370,15 +370,11 @@
             as <a href="https://nginx.org/en">nginx</a> or
             <a href="https://github.com/caddyserver/caddy">Caddy</a>, and get
             HTTPS working. If you need a custom domain that looks like
-            <code>name.0xc84.fyi</code>
+            <code>name.0xc84.fyi</code>, send a message in the group chat!
 
-            <label for="sn-3" class="sidenote-toggle sidenote-number"></label>
-            <input type="checkbox" id="sn-3" class="sidenote-toggle" />
-            <span class="sidenote">
-                <a href="https://0xc84.fyi"><code>0xc84</code></a>
-                is the hexadecimal representation of 3204, which is
-                <a href="https://mukesh.0xc84.fyi">my</a> room number. </span
-            >, send a message in the group chat!
+            <side-note
+                message='<a href="https://0xc84.fyi"><code>0xc84</code></a> is the hexadecimal representation of 3204, which is <a href="https://mukesh.0xc84.fyi">my</a> room number.'
+            />
         </p>
         <p>
             You can also look into alternative indie web protocols like
@@ -414,13 +410,9 @@
                 >demos</a
             >"
 
-            <label for="sn-4" class="sidenote-toggle sidenote-number"></label>
-            <input type="checkbox" id="sn-4" class="sidenote-toggle" />
-            <span class="sidenote"
-                >If you are curious about the demoscene ecosystem, check out
-                <a href="https://pouet.net">pouët.net</a> and
-                <a href="https://demozoo.org">demozoo</a>.</span
-            >
+            <side-note
+                message='If you are curious about the demoscene ecosystem, check out <a href="https://pouet.net">pouët.net</a> and <a href="https://demozoo.org">demozoo</a>'
+            />
 
             , which are self-contained audiovisual programs created to produce
             impressive visual presentations with the most constraints, either in
@@ -436,16 +428,9 @@
                 >.werkkzeug3</a
             >.
 
-            <label for="sn-5" class="sidenote-toggle sidenote-number"></label>
-            <input type="checkbox" id="sn-5" class="sidenote-toggle" />
-            <span class="sidenote"
-                >Check
-                <a
-                    href="https://newsroom.activisionblizzard.com/p/a-brief-history-of-the-worlds-smallest"
-                    >this</a
-                >
-                article by Blizzard for further details.
-            </span>
+            <side-note
+                message='Check <a href="https://newsroom.activisionblizzard.com/p/a-brief-history-of-the-worlds-smallest">this</a> article by Blizzard for further details.'
+            />
 
             It is very surprising how good its FPS is. Check its gameplay over
             <a href="https://youtu.be/2NBG-sKFaB0">here</a>.
@@ -481,21 +466,10 @@
             algorithm that simulates the flocking behavior of birds.
         </p>
 
-        <br />
-
-        <figure>
-            <center>
-                <img src="./assets/boids.gif" />
-            </center>
-            <figcaption>
-                Boids Simulation. Credits:
-                <a
-                    href="https://blog.yarsalabs.com/flock-simulation-using-boids-in-unity"
-                >
-                    Anuj Shrestha</a
-                >.
-            </figcaption>
-        </figure>
+        <example-figure
+            src="./assets/boids.gif"
+            caption='Boids Simulation. Credits: <a href="https://blog.yarsalabs.com/flock-simulation-using-boids-in-unity">Anuj Shrestha</a>.'
+        />
 
         <ul>
             <li>
@@ -528,19 +502,10 @@
             introduced it to model plant growth.
         </p>
 
-        <br />
-
-        <figure>
-            <center>
-                <img src="./assets/l-system.gif" />
-            </center>
-            <figcaption>
-                Plant growth simulated using an L-system. Credits:
-                <a href="https://ameya98.github.io/WebPPL/generative_art">
-                    Ameya Daigavane</a
-                >.
-            </figcaption>
-        </figure>
+        <example-figure
+            src="./assets/l-system.gif"
+            caption='Plant growth simulated using an L-system. Credits: <a href="https://ameya98.github.io/WebPPL/generative_art">Ameya Daigavane</a>.'
+        />
 
         <ul>
             <li>
@@ -583,17 +548,10 @@
             >, an Android game.
         </p>
 
-        <br />
-
-        <figure>
-            <center>
-                <img src="./assets/sandbox.gif" />
-            </center>
-            <figcaption>
-                Sandbox made using
-                <a href="https://github.com/0xmukesh/oasis">Oasis</a>.
-            </figcaption>
-        </figure>
+        <example-figure
+            src="./assets/sandbox.gif"
+            caption='Sandbox made using <a href="https://github.com/0xmukesh/oasis">Oasis</a>.'
+        />
 
         <ul>
             <li>
@@ -627,19 +585,10 @@
             transformation of complex numbers.
         </p>
 
-        <br />
-
-        <figure>
-            <center>
-                <img src="./assets/julia.png" />
-            </center>
-            <figcaption>
-                Julia set visualization. Credits:
-                <a href="https://github.com/brn-dev/FractalVisualizer"
-                    >Dominik Baron</a
-                >.
-            </figcaption>
-        </figure>
+        <example-figure
+            src="./assets/julia.png"
+            caption='Julia set visualization. Credits: <a href="https://github.com/brn-dev/FractalVisualizer">Dominik Baron</a>.'
+        />
 
         <ul>
             <li>
@@ -688,19 +637,10 @@
             algorithms.
         </p>
 
-        <br />
-
-        <figure>
-            <center>
-                <img src="./assets/wfc.gif" />
-            </center>
-            <figcaption>
-                Wave function collapse generation visualization. Credits:
-                <a href="https://github.com/mxgmn/WaveFunctionCollapse"
-                    >Maxim Gumin</a
-                >.
-            </figcaption>
-        </figure>
+        <example-figure
+            src="./assets/wfc.gif"
+            caption='Wave function collapse visualization. Credits: <a href="https://github.com/mxgmn/WaveFunctionCollapse">Maxim Gumin</a>.'
+        />
 
         <ul>
             <li>
@@ -778,16 +718,9 @@
             <a href="https://github.com/tsoding/olive.c"><code>olive.c</code></a
             >.
 
-            <label for="sn-6" class="sidenote-toggle sidenote-number"></label>
-            <input type="checkbox" id="sn-6" class="sidenote-toggle" />
-            <span class="sidenote"
-                >If you are curious, check
-                <a
-                    href="https://youtube.com/playlist?list=PLpM-Dvs8t0VaOBDp6cVRLBScgSJ2L8blq"
-                    >this</a
-                >
-                playlist where he develops his software-rendered 3D game.
-            </span>
+            <side-note
+                message='If you are curious, check <a href="https://youtube.com/playlist?list=PLpM-Dvs8t0VaOBDp6cVRLBScgSJ2L8blq">this</a> playlist, where he develops his software-rendered 3D game.'
+            />
         </p>
 
         <h4 id="rasterization">Rasterization</h4>
@@ -808,22 +741,10 @@
             renderer.
         </p>
 
-        <br />
-
-        <figure>
-            <center>
-                <img src="./assets/rasterization.png" />
-            </center>
-            <figcaption>
-                Example render using
-                <a href="https://github.com/ssloy/tinyrenderer">tinyrenderer</a
-                >. Credits:
-                <a
-                    href="https://haqr.eu/tinyrenderer/#teaser-few-examples-made-with-the-renderer"
-                    >Dmitry V. Sokolov</a
-                >.
-            </figcaption>
-        </figure>
+        <example-figure
+            src="./assets/rasterization.png"
+            caption='Example render using <a href="https://github.com/ssloy/tinyrenderer"><code>tinyrenderer</code></a>. Credits: <a href="https://haqr.eu/tinyrenderer/#teaser-few-examples-made-with-the-renderer">Dmitry V. Sokolov</a>.'
+        />
 
         <ul>
             <li>
@@ -855,20 +776,10 @@
             as reflections and shadows.
         </p>
 
-        <br />
-
-        <figure>
-            <center>
-                <img src="./assets/ray-tracing.jpg" />
-            </center>
-            <figcaption>
-                Final scene from
-                <a href="https://github.com/mxgmn/WaveFunctionCollapse"
-                    >Ray Tracing in One Weekend</a
-                >
-                book.
-            </figcaption>
-        </figure>
+        <example-figure
+            src="./assets/ray-tracing.jpg"
+            caption='Final scene from <a href="https://raytracing.github.io/books/RayTracingInOneWeekend.html">Ray Tracing in One Weekend</a> book.'
+        />
 
         <ul>
             <li>
@@ -908,18 +819,10 @@
             >'s ray caster, which is how it gets its 2.5D visuals.
         </p>
 
-        <br />
-
-        <figure>
-            <center>
-                <img src="./assets/ray-casting.gif" />
-            </center>
-            <figcaption>
-                Wolfenstein 3D-like raycaster. Credits:
-                <a href="https://en.wikipedia.org/wiki/Ray_casting">Wikipedia</a
-                >.
-            </figcaption>
-        </figure>
+        <example-figure
+            src="./assets/ray-casting.gif"
+            caption='Wolfenstein 3D-like raycaster. Credits: <a href="https://en.wikipedia.org/wiki/Ray_casting">Wikipedia</a>.'
+        />
 
         <ul>
             <li>
@@ -958,9 +861,7 @@
                 >Ray marching</a
             >
 
-            <label for="sn-7" class="sidenote-toggle sidenote-number"></label>
-            <input type="checkbox" id="sn-7" class="sidenote-toggle" />
-            <span class="sidenote">Too many "rays", I know.</span>
+            <side-note message='Too many "rays", I know.' />
 
             is another computer-graphics technique that is especially useful for
             rendering shapes which don't have a
@@ -970,16 +871,11 @@
         </p>
         <p>
             But not every object has neat, elegant intersection formulas,
-            especially the ones that grow out into fluid-like morphs.
+            especially the ones that morph into fluid-like shapes.
 
-            <label for="sn-8" class="sidenote-toggle sidenote-number"></label>
-            <input type="checkbox" id="sn-8" class="sidenote-toggle" />
-            <span class="sidenote"
-                >Check
-                <a href="https://www.shadertoy.com/view/stBXzt">this</a>
-                really cool shader on how a cube morphs into a fluid-like body
-                and transitions between that state.</span
-            >
+            <side-note
+                message='Check <a href="https://www.shadertoy.com/view/stBXzt">this</a> really cool shader on how a cube morphs into a fluid-like body and transitions between those states.'
+            />
         </p>
         <p>
             The idea is to advance a ray through the scene in small steps, using
@@ -988,19 +884,10 @@
             surface or crosses a certain set threshold.
         </p>
 
-        <br />
-
-        <center>
-            <figure>
-                <img src="./assets/ray-marching.gif" />
-                <figcaption>
-                    Liquid-y blob rendered using ray marching. Credits:
-                    <a href="https://michaelwalczyk.com/blog-ray-marching.html">
-                        Michael Walczyk</a
-                    >.
-                </figcaption>
-            </figure>
-        </center>
+        <example-figure
+            src="./assets/ray-marching.gif"
+            caption='Liquid-y blob rendered using ray marching. Credits: <a href="https://michaelwalczyk.com/blog-ray-marching.html">Michael Walczyk</a>.'
+        />
 
         <ul>
             <li>
@@ -1063,21 +950,10 @@
             type checking and code generation, a clean structure to walk over.
         </p>
 
-        <br />
-
-        <center>
-            <figure>
-                <img src="./assets/parser-job.png" />
-                <figcaption>
-                    Visual representation of AST. Credits:
-                    <a
-                        href="https://matklad.github.io/2020/04/13/simple-but-powerful-pratt-parsing.html#Introduction"
-                    >
-                        Matklad</a
-                    >.
-                </figcaption>
-            </figure>
-        </center>
+        <example-figure
+            src="./assets/parser-job.png"
+            caption='Visual representation of a simple AST. Credits: <a href="https://matklad.github.io/2020/04/13/simple-but-powerful-pratt-parsing.html#Introduction">Matklad</a>.'
+        />
 
         <br />
         <hr />
@@ -1332,15 +1208,14 @@
                 of the loop and move on to the next statement; otherwise, repeat
                 the statements within the body of the loop.
                 <br />
+                <br />
                 Similarly, if the instruction pointer points at
                 <code>[</code> and the byte at data pointer is zero then move
                 the instruction pointer to the command after the matching
-                <code>]</code> command.
-                <br />
-                If the instruction pointer points at <code>]</code> and the byte
-                at the data pointer is non-zero, then move the instruction
-                pointer to the command after the matching
-                <code>[</code> command.
+                <code>]</code> command. If the instruction pointer points at
+                <code>]</code> and the byte at the data pointer is non-zero,
+                then move the instruction pointer to the command after the
+                matching <code>[</code> command.
             </li>
         </ul>
 
@@ -1350,6 +1225,11 @@
             it is not complicated enough to write an interpreter for it, but
             still you can do a lot of stuff.
         </p>
+
+        <example-figure
+            src="./assets/bf-hello-world.png"
+            caption='"Hello World!" in Brainfuck. Credits: <a href="https://en.wikipedia.org/wiki/Brainfuck#Hello_World">Wikipedia</a>.'
+        />
 
         <ul>
             <li>
@@ -1378,9 +1258,87 @@
         </ul>
 
         <h4 id="lisp">Lisp interpreter</h4>
-        <p>TODO</p>
+        <p>
+            <a href="https://en.wikipedia.org/wiki/Lisp_(programming_language)"
+                >Lisp</a
+            >
+            is another popular programming language known for its minimalist
+            syntax. One of the most distinctive features of Lisp from a
+            syntactic point of view is its usage of parentheses and
+            <a href="https://simple.wikipedia.org/wiki/Prefix_notation"
+                >prefix notation</a
+            >. It uses
+            <a href="https://en.wikipedia.org/wiki/S-expression"
+                >S-expressions</a
+            >, where the source code is represented in the form of nested
+            list-like format, almost like the source code itself is the AST.
+            This is one of the reasons why the parsing step in Lisp interpreters
+            is almost nonexistent.
+        </p>
+
+        <example-figure
+            src="./assets/s-expressions.png"
+            caption="Structure of S-expressions"
+        />
+
+        <p>
+            There are many dialects of Lisp. Some well-known ones include
+            <a href="https://www.scheme.org">Scheme</a>,
+            <a href="https://racket-lang.org">Racket</a>,
+            <a href="https://clojure.org">Clojure</a> and
+            <a
+                href="https://www.gnu.org/software/emacs/manual/html_node/elisp/index.html"
+                >Emacs Lisp</a
+            >. Each one of them has its own ecosystem and use case. Clojure runs
+            on the JVM and is often used for practical applications, in part
+            because it can
+            <a href="https://clojure.org/reference/java_interop"
+                >interoperate with Java libraries</a
+            >. Scheme is a family of language standards and implementations,
+            known for its small, elegant core. Racket is a general-purpose
+            language with a particular focus on
+            <a href="https://cs.brown.edu/research/plt">education</a> and
+            language design. Emacs Lisp is used primarily to extend and
+            customize the
+            <a href="https://www.gnu.org/software/emacs">Emacs editor</a>.
+        </p>
+
+        <p>
+            Here is a simple example code snippet written in Scheme which
+            computes the area of a circle of radius 10 and prints the result:
+        </p>
+
+        <pre><code class="language-scheme">(define pi 3.141592653589793)
+(define (area r) (* pi (* r r)))
+(display (area 10))
+(newline)</code></pre>
+
+        <ul>
+            <li>
+                <a href="https://www.norvig.com/lispy.html"
+                    >(How to Write a (Lisp) Interpreter (in Python))</a
+                >
+            </li>
+            <li>
+                <a href="https://lwcarani.github.io/posts/lisp-interpreter"
+                    >Luke Carani :: Writing a Lisp Interpreter in Python</a
+                >
+            </li>
+            <li>
+                <a href="https://mattbruv.github.io/mplisp"
+                    >What I learned writing a LISP Interpreter</a
+                >
+            </li>
+            <li>
+                <a
+                    href="https://www.cs.cmu.edu/~112/notes/advanced-topic-lisp.html"
+                    >CMU 15-112 :: Writing an Interpreter (for Lisp)</a
+                >
+            </li>
+        </ul>
 
         <h4 id="lambda-calculus">Untyped lambda calculus interpreter</h4>
+        <p>TODO</p>
 
         <h3 id="emulators-runtime-systems">Emulators and Runtime systems</h3>
         <p>TODO</p>
@@ -1407,22 +1365,10 @@
             >, allowing people to play against it through Lichess.
         </p>
 
-        <br />
-
-        <center>
-            <figure>
-                <img src="./assets/chess-engine.gif" />
-                <figcaption>
-                    Demo of a simple chess engine made using alpha-beta pruning.
-                    Credits:
-                    <a
-                        href="https://www.freecodecamp.org/news/simple-chess-ai-step-by-step-1d55a9266977"
-                    >
-                        Lauri Hartikka, FreeCodeCamp</a
-                    >.
-                </figcaption>
-            </figure>
-        </center>
+        <example-figure
+            src="./assets/chess-engine.gif"
+            caption='Demo of a simple chess engine which uses alpha-beta pruning. <a href="https://www.freecodecamp.org/news/simple-chess-ai-step-by-step-1d55a9266977">Lauri Hartikka</a>.'
+        />
 
         <ul>
             <li>
