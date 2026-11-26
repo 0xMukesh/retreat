@@ -13,7 +13,6 @@
         />
         <link rel="stylesheet" href="./global.css" />
 
-        <script src="./utils.js"></script>
         <script
             id="MathJax-script"
             async
@@ -21,6 +20,9 @@
         ></script>
         <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.js"></script>
         <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-scheme.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+        <script src="./utils.js"></script>
 
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://mukesh.0xc84.fyi/retreat" />
@@ -137,10 +139,13 @@
                                 </ol>
                             </li>
                             <li>
-                                <a href="#runtime-systems-emulators"
-                                    >Runtime systems and Emulators</a
+                                <a href="#emulators-runtime-systems"
+                                    >Emulators and Runtime systems</a
                                 >
                                 <ol>
+                                    <li>
+                                        <a href="#chip-8">CHIP-8 emulator</a>
+                                    </li>
                                     <li>
                                         <a href="#arena-allocator"
                                             >Arena allocator</a
@@ -150,9 +155,6 @@
                                         <a href="#mark-sweep-gc"
                                             >Mark-and-sweep garbage collector</a
                                         >
-                                    </li>
-                                    <li>
-                                        <a href="#chip-8">CHIP-8 emulator</a>
                                     </li>
                                     <li>
                                         <a href="#container-engine"
@@ -269,7 +271,7 @@
         <h2 id="ideas">What can I work on?</h2>
         <p>
             If you are looking for a source of inspiration for a project idea,
-            feel free to go through the below list of project ideas, along with
+            feel free to go through the list below of project ideas, along with
             a couple of related detours and corresponding resources. We've tried
             to cover project ideas of varying complexities, and obviously, the
             list is not exhaustive. If you still feel confused, don't hesitate
@@ -424,7 +426,7 @@
             concepts or models, and we discovered many of them through
             <a href="https://thecodingtrain.com">The Coding Train</a>'s YouTube
             channel. Many of the tutorials use
-            <a href="https://p5js.org">p5.js</a>. If you’re new to p5.js, check
+            <a href="https://p5js.org">p5.js</a>. If you're new to p5.js, check
             out this playlist to get started:
             <a
                 href="https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA"
@@ -1008,11 +1010,11 @@
                 <a href="https://en.wikipedia.org/wiki/Bottom-up_parsing"
                     >bottom-up parsing</a
                 >
-                i.e. they read tokens left to right and combine them into larger
-                constructs once a complete grammar rule has been recognized.
-                This style of parser is much harder and less intuitive to write
-                by hand, so LR-style parsers are generally produced by parser
-                generator tools like
+                i.e., they read tokens left to right and combine them into
+                larger constructs once a complete grammar rule has been
+                recognized. This style of parser is much harder and less
+                intuitive to write by hand, so LR-style parsers are generally
+                produced by parser generator tools like
                 <a href="https://en.wikipedia.org/wiki/Yacc">Yacc</a> or
                 <a href="https://www.gnu.org/software/bison">Bison</a>, which
                 take a grammar as input and generate the parser for you. In
@@ -1024,12 +1026,12 @@
             </li>
             <li>
                 Parser combinators are another interesting parsing technique,
-                where the entire parser is built by composing many tiny "parser"
-                functions. Each small function parses one thing (a character, a
-                number, a string), and higher-order functions like "sequence",
-                "choice", and "many" glue them together. Because of this
-                composition, the code for the parser ends up reading almost like
-                the grammar itself. Haskell's
+                where the entire parser is built by composing many tiny
+                "parsers" functions. Each small function parses one thing (a
+                character, a number, a string), and higher-order functions like
+                "sequence", "choice", and "many" glue them together. Because of
+                this composition, the code for the parser ends up reading almost
+                like the grammar itself. Haskell's
                 <a href="https://hackage.haskell.org/package/parsec"
                     ><code>parsec</code></a
                 >
@@ -1310,21 +1312,158 @@
         </ul>
 
         <h4 id="lambda-calculus">Lambda calculus interpreter</h4>
-        <p>TODO</p>
+        <p>
+            Writing a small, untyped lambda calculus interpreter is a really fun
+            way to learn about the core functional programming concepts without
+            having to force yourself to learn a new programming language.
+        </p>
+
+        <p>
+            Apart from Turing machines, there is another mathematical model of a
+            universal computer in computer science:
+            <a href="https://en.wikipedia.org/wiki/Lambda_calculus"
+                >lambda calculus</a
+            >. In lambda calculus, all you have are functions. Yep, using just
+            functions and function calls, it's possible to build a universal
+            machine.
+        </p>
+
+        <p>The three main syntactic constructs of lambda calculus are:</p>
+
+        <ol>
+            <li>Variables: \(x\), \(y\), \(z\)</li>
+            <li>
+                Abstraction: \(\lambda x.M\), where \(x\) is the function
+                parameter and \(M\) is the function body.
+            </li>
+            <li>
+                Application: \(M\) \(N\), where \(M\) is the function being
+                applied and \(N\) is the argument passed to it.
+            </li>
+        </ol>
+
+        <p>Here's how you define a function in lambda calculus:</p>
+
+        \[\lambda x.M\]
+
+        <p>
+            Here, \(\lambda\) marks the start of a function. It's followed by a
+            variable (in this case, \(x\)), and a dot separates the function
+            argument from the body. This is very similar to how you define
+            anonymous functions in modern programming languages. \(\lambda x.x\)
+            is equivalent to
+            <code class="language-py">lambda x: x</code> in Python.
+        </p>
+
+        <p>
+            To pass more than one argument, you use
+            <a href="https://en.wikipedia.org/wiki/Currying">currying</a>. It's
+            a technique for representing a function that takes multiple
+            arguments as a sequence of functions, each of which takes a single
+            argument.
+        </p>
+
+        \[\lambda x.\lambda y.M\]
+
+        <p>
+            Here's a small code snippet that uses currying in JavaScript to
+            “partially” apply a function:
+        </p>
+
+        <pre><code class="language-js">function add(a) {
+  return function(b) {
+    return a + b;
+  }
+}
+
+const incrementByTen = add(10);
+console.log(incrementByTen(5)); // 15</code></pre>
+
+        <p>
+            <code>incrementByTen</code> is a function in its own right. It takes
+            a single argument and returns a new value by adding 10 to that
+            argument.
+        </p>
+
+        <example-figure
+            src="./assets/lambda.png"
+            caption='Calculating <code>fib(3)</code> using my <a href="https://github.com/0xmukesh/lambda">lambda calculus interpreter</a>, conveniently named <code>lambda</code>. <a href="https://en.wikipedia.org/wiki/Church_encoding#Church_numerals">Church encoding</a> is used to represent the integers.'
+        />
+
+        <p>
+            There's quite a lot to cover when explaining how functions are
+            evaluated. There are different evaluation strategies, and each has
+            its own pros and cons. To avoid turning this into a functional
+            programming course, I suggest checking out the following resources
+            to learn more:
+        </p>
+
+        <ol>
+            <li>
+                <a href="https://youtu.be/ViPNHMSUcog"
+                    >Eyesomorphic :: Programming with Math</a
+                >
+            </li>
+            <li>
+                <a href="https://www.youtube.com/watch?v=KuVUfbWoROw"
+                    >Tsoding :: Smallest Pure Functional Language in C</a
+                >
+            </li>
+            <li>
+                <a href="https://arxiv.org/pdf/1503.09060"
+                    >A Tutorial Introduction to the Lambda Calculus</a
+                >
+            </li>
+            <li>
+                <a
+                    href="https://www.jtolio.com/2017/03/whiteboard-problems-in-pure-lambda-calculus"
+                    >Whiteboard problems in pure Lambda Calculus</a
+                >
+            </li>
+            <li>
+                <a
+                    href="https://tadeuzagallo.com/blog/writing-a-lambda-calculus-interpreter-in-javascript/"
+                    >Tadeu Zagallo :: A λ-calculus interpreter</a
+                >
+            </li>
+            <li>
+                <a
+                    href="https://jonathanlorimer.dev/posts/motivating-laziness.html"
+                    >Intro to FP Through λ-Calculus - Motivating Laziness</a
+                >
+            </li>
+            <li>
+                <a href="https://mukesh.0xc84.fyi/blog/lambda-calculus.html"
+                    >A primer on Lambda Calculus</a
+                >
+
+                <side-note message="Shameless plug" />
+            </li>
+            <li>
+                <a href="https://github.com/tsoding/lamb"
+                    ><code>tsoding/lamb</code></a
+                >
+            </li>
+            <li>
+                <a href="https://github.com/minchingtonak/lambster"
+                    ><code>minchingtonak/lambster</code></a
+                >
+            </li>
+        </ol>
 
         <h4 id="bytecode-vm">Bytecode VM</h4>
         <p>TOOD</p>
 
-        <h3 id="runtime-systems-emulators">Runtime systems and Emulators</h3>
+        <h3 id="emulators-runtime-systems">Emulators and Runtime systems</h3>
+        <p>TODO</p>
+
+        <h4 id="chip-8">CHIP-8</h4>
         <p>TODO</p>
 
         <h4 id="arena-allocator">Arena allocator</h4>
         <p>TODO</p>
 
         <h4 id="mark-sweep-gc">Mark-and-sweep garbage collector</h4>
-        <p>TODO</p>
-
-        <h4 id="chip-8">CHIP-8</h4>
         <p>TODO</p>
 
         <h4 id="container-engine">Docker-like container runtime engine</h4>
