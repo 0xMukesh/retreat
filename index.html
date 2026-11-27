@@ -4,25 +4,35 @@
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>Winter Programming Retreat</title>
-        <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
+        <link rel="icon" type="image/x-icon" href="./images/favicon.ico" />
 
+        <script src="./scripts/main.js"></script>
+        <link rel="stylesheet" href="./styles/global.css" />
+
+        <!--LaTeX.css-->
         <link rel="stylesheet" href="https://latex.vercel.app/style.css" />
+
+        <!--Prism.js-->
         <link
             rel="stylesheet"
             href="https://latex.vercel.app/prism/prism.css"
         />
-        <link rel="stylesheet" href="./global.css" />
+        <script defer src="./scripts/prism.js"></script>
 
+        <!--KaTeX-->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css"
+        />
         <script
-            id="MathJax-script"
-            async
-            src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+            defer
+            src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js"
         ></script>
-        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-scheme.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
-        <script src="./utils.js"></script>
+        <script
+            defer
+            src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js"
+            onload="renderMathInElement(document.body)"
+        ></script>
 
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://mukesh.0xc84.fyi/retreat" />
@@ -424,7 +434,7 @@
         </p>
 
         <example-figure
-            src="./assets/boids.gif"
+            src="./images/boids.gif"
             caption='Boids Simulation. Credits: <a href="https://blog.yarsalabs.com/flock-simulation-using-boids-in-unity">Anuj Shrestha</a>.'
         />
 
@@ -470,7 +480,7 @@
         </p>
 
         <example-figure
-            src="./assets/l-system.gif"
+            src="./images/l-system.gif"
             caption='Plant growth simulated using an L-system. Credits: <a href="https://ameya98.github.io/WebPPL/generative_art">Ameya Daigavane</a>.'
         />
 
@@ -522,7 +532,7 @@
         </p>
 
         <example-figure
-            src="./assets/sandbox.gif"
+            src="./images/sandbox.gif"
             caption='Sandbox made using <a href="https://github.com/0xmukesh/oasis">Oasis</a>.'
         />
 
@@ -565,7 +575,7 @@
         </p>
 
         <example-figure
-            src="./assets/julia.png"
+            src="./images/julia.png"
             caption='Julia set visualization. Credits: <a href="https://github.com/brn-dev/FractalVisualizer">Dominik Baron</a>.'
         />
 
@@ -626,7 +636,7 @@
         </p>
 
         <example-figure
-            src="./assets/wfc.gif"
+            src="./images/wfc.gif"
             caption='Wave function collapse visualization. Credits: <a href="https://github.com/mxgmn/WaveFunctionCollapse">Maxim Gumin</a>.'
         />
 
@@ -750,7 +760,7 @@
         </p>
 
         <example-figure
-            src="./assets/rasterization.png"
+            src="./images/rasterization.png"
             caption='Example render using <a href="https://github.com/ssloy/tinyrenderer"><code>tinyrenderer</code></a>. Credits: <a href="https://haqr.eu/tinyrenderer/#teaser-few-examples-made-with-the-renderer">Dmitry V. Sokolov</a>.'
         />
 
@@ -791,7 +801,7 @@
         </p>
 
         <example-figure
-            src="./assets/ray-tracing.jpg"
+            src="./images/ray-tracing.jpg"
             caption='Final scene from <a href="https://raytracing.github.io/books/RayTracingInOneWeekend.html">Ray Tracing in One Weekend</a> book.'
         />
 
@@ -843,7 +853,7 @@
         </p>
 
         <example-figure
-            src="./assets/ray-casting.gif"
+            src="./images/ray-casting.gif"
             caption='Wolfenstein 3D-like raycaster. Credits: <a href="https://en.wikipedia.org/wiki/Ray_casting">Wikipedia</a>.'
         />
 
@@ -916,7 +926,7 @@
         </p>
 
         <example-figure
-            src="./assets/ray-marching.gif"
+            src="./images/ray-marching.gif"
             caption='Liquid-y blob rendered using ray marching. Credits: <a href="https://michaelwalczyk.com/blog-ray-marching.html">Michael Walczyk</a>.'
         />
 
@@ -994,7 +1004,7 @@
         </p>
 
         <example-figure
-            src="./assets/parser-job.png"
+            src="./images/parser-job.png"
             caption='Visual representation of a simple AST. Credits: <a href="https://matklad.github.io/2020/04/13/simple-but-powerful-pratt-parsing.html#Introduction">Matklad</a>.'
         />
 
@@ -1249,7 +1259,7 @@
         </p>
 
         <example-figure
-            src="./assets/bf-hello-world.png"
+            src="./images/bf-hello-world.png"
             caption='"Hello World!" in Brainfuck. Credits: <a href="https://en.wikipedia.org/wiki/Brainfuck#Hello_World">Wikipedia</a>.'
         />
 
@@ -1301,7 +1311,7 @@
         </p>
 
         <example-figure
-            src="./assets/s-expressions.png"
+            src="./images/s-expressions.png"
             caption="Structure of S-expressions"
         />
 
@@ -1439,7 +1449,7 @@ console.log(incrementByTen(5)); // 15</code></pre>
         </p>
 
         <example-figure
-            src="./assets/lambda.png"
+            src="./images/lambda.png"
             caption='Calculating <code>fib(3)</code> using my <a href="https://github.com/0xmukesh/lambda">lambda calculus interpreter</a>, conveniently named <code>lambda</code>. <a href="https://en.wikipedia.org/wiki/Church_encoding#Church_numerals">Church encoding</a> is used to represent the integers.'
         />
 
@@ -1534,7 +1544,7 @@ console.log(incrementByTen(5)); // 15</code></pre>
         </p>
 
         <example-figure
-            src="./assets/chess-engine.gif"
+            src="./images/chess-engine.gif"
             caption='Demo of a simple chess engine which uses alpha-beta pruning. <a href="https://www.freecodecamp.org/news/simple-chess-ai-step-by-step-1d55a9266977">Lauri Hartikka</a>.'
         />
 
@@ -1563,12 +1573,6 @@ console.log(incrementByTen(5)); // 15</code></pre>
             </li>
         </ul>
 
-        <h4 id="chip-8">CHIP-8</h4>
-        <p>TODO</p>
-
-        <h4 id="container-engine">Docker-like container runtime engine</h4>
-        <p>TODO</p>
-
         <h2 id="ai">AI Disclosure</h2>
         <p>
             We wrote all of the content on this site, and none of it was
@@ -1590,7 +1594,7 @@ console.log(incrementByTen(5)); // 15</code></pre>
                     >Pixelta</a
                 >
                 font by <a href="https://blankidsfonts.com">Blankids</a>, used
-                for creating the <a href="./assets/og.png">OG image</a>.
+                for creating the <a href="./images/og.png">OG image</a>.
             </li>
             <li>
                 <a href="https://stonecastle.itch.io/pixel-art-snowflakes"
