@@ -8,7 +8,7 @@ function el(tag, attrs = {}, ...children) {
 }
 
 async function renderProjects(
-  url = "../data/projects.json",
+  url = "./data/projects.json",
   target = "#projects",
 ) {
   const root = document.querySelector(target);
