@@ -25,5 +25,14 @@
       "name": "Jibendra Kumar Garai",
       "gh_username": "Galaxyyus"
     }
+  },
+    {
+    "name": "Fluid Simulation",
+    "repo_link": "https://github.com/Ayaan-Surkhi/fluid_simulation",
+    "description": "A 2D implementation of fluid simulation using p5.js",
+    "author": {
+      "name": "Ayaan Surkhi",
+      "gh_username": "Ayaan-Surkhi"
+    }
   }
 ]
