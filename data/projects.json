@@ -25,6 +25,15 @@
       "name": "Jibendra Kumar Garai",
       "gh_username": "Galaxyyus"
     }
+  }, 
+  {
+    "name": "Shulker Box",
+    "repo_link": "https://github.com/Ayaan-Surkhi/shulker_box",
+    "description": "Personal blog, for writing out whatever",
+    "author": {
+      "name": "Ayaan Surkhi",
+      "gh_username": "Ayaan-Surkhi"
+    }
   },
     {
     "name": "Fluid Simulation",
