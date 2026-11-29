@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Marmot",
+    "repo_link": "https://github.com/0xmukesh/marmot",
+    "description": "A <a href=\"https://100r.co/site/uxn.html\">Uxn</a> emulator written in OCaml",
+    "author": {
+      "name": "Mukesh",
+      "gh_username": "0xmukesh"
+    }
+  },
+  {
+    "name": "Oasis",
+    "repo_link": "https://github.com/0xmukesh/oasis",
+    "description": "A PICO-8 like fantasy console made using Raylib",
+    "author": {
+      "name": "Mukesh",
+      "gh_username": "0xmukesh"
+    }
+  },
+  {
+    "name": "b64",
+    "repo_link": "https://github.com/Galaxyyus/Base64-Encoder",
+    "description": "A lightweight command-line tool for encoding and decoding Base64 written in C++",
+    "author": {
+      "name": "Jibendra Kumar Garai",
+      "gh_username": "Galaxyyus"
+    }
+  }
+]
