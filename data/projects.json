@@ -25,5 +25,23 @@
       "name": "Jibendra Kumar Garai",
       "gh_username": "Galaxyyus"
     }
+  }, 
+  {
+    "name": "Shulker Box",
+    "repo_link": "https://github.com/Ayaan-Surkhi/shulker_box",
+    "description": "Personal blog, for writing out whatever",
+    "author": {
+      "name": "Ayaan Surkhi",
+      "gh_username": "Ayaan-Surkhi"
+    }
+  },
+    {
+    "name": "Fluid Simulation",
+    "repo_link": "https://github.com/Ayaan-Surkhi/fluid_simulation",
+    "description": "A 2D implementation of fluid simulation using p5.js",
+    "author": {
+      "name": "Ayaan Surkhi",
+      "gh_username": "Ayaan-Surkhi"
+    }
   }
 ]
