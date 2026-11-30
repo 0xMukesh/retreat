@@ -56,7 +56,7 @@
   {
     "name": "PacMan",
     "repo_link": "https://github.com/PranavUmbarkar06/PacMan",
-    "description": "Using RL-based methods to let PacMan avoid the Ghost and collect pellets",
+    "description": "A Pac-Man game that uses RL to avoid ghosts and collect pellets",
     "author": {
       "name": "Pranav Umbarkar",
       "gh_username": "PranavUmbarkar06"
