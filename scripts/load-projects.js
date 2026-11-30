@@ -29,7 +29,7 @@ async function renderProjects(
         el(
           "li",
           {},
-          el("a", { href: p.repo_link }, p.name),
+          el("a", p.repo_link !== "" ? { href: p.repo_link } : {}, p.name),
           ": ",
           ...desc.childNodes,
           ", by ",

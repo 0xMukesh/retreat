@@ -25,7 +25,7 @@
       "name": "Jibendra Kumar Garai",
       "gh_username": "Galaxyyus"
     }
-  }, 
+  },
   {
     "name": "Shulker Box",
     "repo_link": "https://github.com/Ayaan-Surkhi/shulker_box",
@@ -35,13 +35,58 @@
       "gh_username": "Ayaan-Surkhi"
     }
   },
-    {
+  {
     "name": "Fluid Simulation",
     "repo_link": "https://github.com/Ayaan-Surkhi/fluid_simulation",
     "description": "A 2D implementation of fluid simulation using p5.js",
     "author": {
       "name": "Ayaan Surkhi",
       "gh_username": "Ayaan-Surkhi"
+    }
+  },
+  {
+    "name": "Gitter",
+    "repo_link": "",
+    "description": "A native Linux application for fast Git diffing built using <a href=\"https://gpui.rs\">GPUI</a>",
+    "author": {
+      "name": "Saksham",
+      "gh_username": "sawankrs98-afk"
+    }
+  },
+  {
+    "name": "PacMan",
+    "repo_link": "https://github.com/PranavUmbarkar06/PacMan",
+    "description": "Using RL-based methods to let PacMan avoid the Ghost and collect pellets",
+    "author": {
+      "name": "Pranav Umbarkar",
+      "gh_username": "PranavUmbarkar06"
+    }
+  },
+  {
+    "name": "Echo",
+    "repo_link": "https://github.com/damnbadcoder/Echo",
+    "description": "Echo is a peer-to-peer messaging application for Android operated via BLE",
+    "author": {
+      "name": "Mradual Pal",
+      "gh_username": "eveniota"
+    }
+  },
+  {
+    "name": "mojotracer",
+    "repo_link": "",
+    "description": "A Raytracer written in <a href=\"https://mojolang.org\">Mojo</a>",
+    "author": {
+      "name": "Axiss",
+      "gh_username": "karthik20066002"
+    }
+  },
+  {
+    "name": "LFS",
+    "repo_link": "",
+    "description": "Reading through <a href=\"https://www.linuxfromscratch.org/lfs\">Linux From Scratch</a> main book and attempting it",
+    "author": {
+      "name": "Harshvardhan Maurya",
+      "gh_username": "harshvardhan0maurya"
     }
   }
 ]
